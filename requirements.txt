@@ -1,5 +1,5 @@
-numpy>=2.0  # pyarrow and the saved models need NumPy 2
-pandas>=2.2.3
+numpy>=2.5.5  # pyarrow and the saved models need NumPy 2
+pandas>=3.1.2
 pyarrow
 requests
 python-dotenv
@@ -19,5 +19,5 @@ seaborn
 shap
 jupyter
 
-duckdb>=1.0.0
+duckdb>=2.0.1
 

@@ -2,10 +2,10 @@
 # The full requirements.txt adds training and notebook packages
 # (tensorflow, jupyter, ...) that the API never imports.
 
-numpy>=2.0
-pandas>=2.2.3
+numpy>=2.5.5
+pandas>=3.1.2
 pyarrow
-duckdb>=1.0.0
+duckdb>=2.0.1
 scikit-learn
 xgboost
 joblib
