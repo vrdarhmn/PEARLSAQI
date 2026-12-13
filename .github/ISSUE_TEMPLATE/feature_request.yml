@@ -1,0 +1,15 @@
+name: Feature idea
+description: A new city, chart, model improvement or anything else
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What should PEARLSAQI do?
+      placeholder: Add Sukkur and Larkana to the monitored cities.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it useful?

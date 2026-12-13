@@ -283,7 +283,7 @@ python -m src.pipelines.hourly_to_daily_pipeline
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/VrdaRehman01/PEARLSAQI.git
+git clone https://github.com/vrdarhmn/PEARLSAQI.git
 cd PEARLSAQI
 
 python -m venv .venv

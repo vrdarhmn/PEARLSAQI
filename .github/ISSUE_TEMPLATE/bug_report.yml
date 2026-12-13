@@ -1,0 +1,33 @@
+name: Bug report
+description: A wrong reading, a broken chart, or a pipeline that failed
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Which city and page, and what you saw.
+      placeholder: Lahore's 3-day forecast cards are empty, but the gauge shows AQI 180.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did it happen?
+      options:
+        - Live dashboard (pearlsaqi.vercel.app)
+        - Running locally
+        - GitHub Actions pipeline
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Screenshot, error message or workflow run link (optional)
+      description: Never paste your .env file or tokens.
